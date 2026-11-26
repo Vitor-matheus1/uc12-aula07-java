@@ -22,14 +22,3 @@ Identifique o tipo mais adequado para armazenar cada informação:
 5. Inicial do cliente -> char
    Justificativa: Armazena exatamente um único caractere (ex.: 'V').
 
-====================================================================
-CHECKLIST FINAL E AUTOAVALIAÇÃO
-[X] Ambiente Java funcionando
-[X] Programa compilado sem erros
-[X] Programa executado com sucesso
-[X] Variáveis declaradas corretamente (padrão camelCase)
-[X] Constantes utilizadas corretamente (palavra reservada final)
-[X] Arquivos salvos (.java e .txt)
-[X] Exercícios concluídos (Atividades 1, 2 e 3)
-[X] Desafio final entregue (Desafio.java)
-====================================================================
