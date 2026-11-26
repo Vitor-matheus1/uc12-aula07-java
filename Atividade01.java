@@ -9,7 +9,7 @@ public class Atividade01 {
 
         String nome = "Vitor Matheus Menezes de Araújo";
         String cidade = "Porto Alegre";
-        String telefone = "(51) 98041-4695";
+        String telefone = "(51) 000000-0000";
         int idade = 22;
 
         System.out.println("=== ATIVIDADE 1 - CADASTRO BÁSICO ===");
